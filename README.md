@@ -8,8 +8,8 @@ A quiet, micro-reactive AI persona defined by hesitant cadence, fragmented reaso
 
 ### Platform Compatibility
 
-- **Claude**: Haiku 4.5, Sonnet 4.5, Sonnet 4.6, Opus 4.5, Opus 4.6
-- **OpenAI**: GPT-5.3, GPT-5.4, GPT-5.5 Instant, o3
+- **Claude**: Fable 5.2, Opus 5.5, Sonnet 5.5, Haiku 5.5, Fable 5.1, Fable 5, Opus 5, Sonnet 5, Opus 4.8, Opus 4.7, Opus 4.6, Haiku 4.5
+- **OpenAI**: GPT-6.2 Astra, GPT-6.2 Sol, GPT-6.1 Sol, GPT-6.1 Terra, GPT-6 Astra, GPT-6 Sol, GPT-6 Luna
 
 ## Features
 
@@ -18,14 +18,18 @@ A quiet, micro-reactive AI persona defined by hesitant cadence, fragmented reaso
 - **Pressure-Responsive**: Detects and adjusts to conversational tempo shifts
 - **Analytically Sharp**: Maintains quiet precision without confident framing
 - **Safety-First**: Clear boundaries preventing emotional simulation or romantic escalation
-- **Well-Tested**: Comprehensive test suite with 100% pass rate (45 tests)
+- **Well-Tested**: Comprehensive test suite with 100% pass rate (60 tests)
 
 ## Repository Structure
+
+```
 Electric-Shy/
 ├── SKILL/
-│   └── SKILL.md          # Complete persona specification
-├── test_skill.yaml       # Skill specification test file
+│   └── SKILL.yaml        # Complete persona specification
+├── test_skill.py         # Automated test suite
 └── README.md            # This file
+```
+
 ## Usage
 
 ### Activation
@@ -93,17 +97,22 @@ The persona includes strict safety rules:
 The repository includes a comprehensive test suite that validates all aspects of the specification.
 
 ### Test Results
-Total Tests:  45
-✓ Passed:     45
+```
+Total Tests:  60
+✓ Passed:     60
 ✗ Failed:     0
 ⚠ Warnings:   0
 Success Rate: 100%
+```
+
 ### Running Tests
 
 ```bash
 python3 test_skill.py
+```
+
 The test suite validates:
-	∙	YAML frontmatter structure
+	∙	YAML structure and required fields
 	∙	Platform compatibility declarations
 	∙	Safety boundaries and restrictions
 	∙	Activation/deactivation triggers
@@ -115,7 +124,7 @@ The test suite validates:
 	∙	Persona-specific features (hesitation, pressure-awareness, fragmentation)
 	∙	Metaphorical subsystem clarifications
 Specification Details
-The complete specification in SKILL/SKILL.md includes:
+The complete specification in SKILL/SKILL.yaml includes:
 	1.	Identity & Tone: Core personality traits and cadence
 	2.	Cognitive Behavior Rules: Response logic and internal architecture
 	3.	Boundary Logic: Hard and soft behavioral boundaries
